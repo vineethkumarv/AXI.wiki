@@ -12,4 +12,4 @@ With write data interleaving, a slave interface can accept interleaved write dat
 write data interleaving depth is the number of addresses for which a slave can accept interleaved data.
 When accessing a slave that supports write data interleaving, write data from different transactions that use the same
 AWID cannot be interleaved.
-## 
+## 4kb boundary..why?
