@@ -4,7 +4,8 @@ Transaction contains transfers. Transaction is the whole burst in which number o
 ## Invalid cases    
 
 ## Can write and read happen in the same location at the same clock cycle  
-## How fixed burst occurs using FIFO  
+## How fixed burst occurs using FIFO    
+* In FIXED type of burst the memory location used to 
 ## why WID is removed in AXI4    
 AXI4 removes support for write data interleaving. In AXI4, all of the write data for a transaction must be provided
 in consecutive transfers on the write data channel.  
