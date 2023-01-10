@@ -13,4 +13,7 @@ write data interleaving depth is the number of addresses for which a slave can a
 When accessing a slave that supports write data interleaving, write data from different transactions that use the same
 AWID cannot be interleaved.
 ## 4KB boundary..why?  
-In AXI 4KB boundary is the restriction of a transfer whose memory access exceeds the partitioned 4096 Bytes boundary. means the memory will be divided into few parts of 4KB like 0 to 4095 and 4096 to 8190
+In AXI 4KB boundary is the restriction of a transfer whose memory access exceeds the partitioned 4096 Bytes boundary. means the memory will be divided into few parts of 4KB like 0 to 4095 and 4096 to 8191 and so on.Here 4095,8191... are the 4KB boundaries.  
+* Wherever the transaction may start but once it reaches it's 4KB boundary then the transaction is not carried forward or else should start again at a new location.
+* Why the 4KB boundary means the main memory that is RAM of a AXI protocol implemented is capable of capturing 4KB pages only for any read or write transaction.  
+* But the page size is not limited anywhere based on the architecture ,manufacturing space, cost and hardware it may be changed but not in AXI protocol.
